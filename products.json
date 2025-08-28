@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "short": "Noise-cancelling over-ear",
+    "description": "Immersive sound with active noise cancellation, 30-hour battery life, and ultra-comfortable ear cups.",
+    "price": 149.99,
+    "discount": 20,
+    "image": "images/4.jpeg",
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Camera",
+    "short": "Digital + High Quality",
+    "description": "Capture stunning shots with advanced sensors, get instant sharing notifications, and customize shooting modes.",
+    "price": 199.99,
+    "discount": 10,
+    "image": "images/2.jpg",
+    "category": "Electronics"
+  },
+  {
+    "id": 3,
+    "name": "Smart Watch",
+    "short": "Thin & sleek design",
+    "description": "Lightweight smartwatch with advanced health sensors, long battery life, and customizable faces. Built for fitness and style.",
+    "price": 1299.00,
+    "discount": 15,
+    "image": "images/3.jpg",
+    "category": "Electronics"
+  },
+  {
+    "id": 4,
+    "name": "Ultrabook Laptop",
+    "short": "Thin & powerful",
+    "description": "Lightweight ultrabook with Intel i7, 16GB RAM, and 1TB SSD. Built for productivity and travel.",
+    "price": 89.99,
+    "discount": 25,
+    "image": "images/1.jpeg",
+    "category": "Electronics"
+  },
+  {
+    "id": 5,
+    "name": "Casual Girl's Top",
+    "short": "Comfortable everyday wear",
+    "description": "Trendy girl's top made with soft breathable fabric, perfect for casual outings and daily wear.",
+   "price": 39.00,
+   "discount": 10,
+    "image": "images/5.jpeg",
+    "category": "Fashion"
+  },
+  {
+    "id": 6,
+    "name": "Classic Blue Jeans",
+   "short": "Stylish everyday denim",
+   "description": "Durable slim-fit jeans made with high-quality stretchable fabric for all-day comfort and style.",
+   "price": 79.00,
+   "discount": 12,
+    "image": "images/6.jpeg",
+    "category": "Fashion"
+  },
+  {
+    "id": 7,
+   "name": "Classic Blue Shirt",
+   "short": "Elegant formal wear",
+   "description": "Stylish blue shirt crafted from premium cotton fabric, offering comfort and a sharp look for both office and casual outings.",
+   "price": 65.00,
+   "discount": 15,
+    "image": "images/7.jpeg",
+    "category": "Fashion"
+  },
+  {
+    "id": 8,    
+   "name": "Classic Hoodie",
+   "short": "Cozy casual wear",
+   "description": "Comfortable unisex hoodie made with soft fleece fabric, perfect for layering and everyday style.",
+   "price": 89.00,
+   "discount": 18,
+    "image": "images/8.jpeg",
+    "category": "Fashion"
+  },
+  {
+    "id": 9,
+    "name": "Insulated Bottle",
+    "short": "Keeps drinks cold 24h",
+    "description": "Eco-friendly stainless steel insulated bottle. Keeps drinks cold for 24h and hot for 12h.",
+    "price": 35.00,
+    "discount": 40,
+    "image": "images/9.jpeg",
+    "category": "Lifestyle"
+  },
+  {
+    "id": 10,
+    "name": "Portable Speaker",
+    "short": "Deep bass, 12h battery",
+    "description": "Compact waterproof Bluetooth speaker with deep bass and 12-hour playtime.",
+    "price": 79.99,
+    "discount": 15,
+    "image": "images/10.jpeg",
+    "category": "Lifestyle"
+  },
+  {
+    "id": 11,
+   "name": "Luxury Perfume",
+    "short": "Elegant long-lasting fragrance",
+   "description": "Premium unisex perfume with a captivating blend of floral and woody notes for an unforgettable scent.",
+   "price": 99.00,
+   "discount": 20,
+    "image": "images/11.jpeg",
+    "category": "Lifestyle"
+  },
+  {
+    "id": 12,
+    "name": "Casual Sunglasses",
+    "short": "Warm ambient lighting",
+    "description": "Trendy unisex sunglasses with UV400 protection and lightweight durable frame.",
+    "price": 59.00,
+    "discount": 15,
+    "image": "images/12.jpeg",
+    "category": "Lifestyle"
+  }
+]
